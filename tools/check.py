@@ -3,6 +3,8 @@ import json
 from collections import Counter
 from pathlib import Path
 
+from pages import render
+
 root = Path(__file__).resolve().parents[1]
 html = (root / "Тренажёр.html").read_text(encoding="utf-8")
 rows, _ = json.JSONDecoder().raw_decode(html.split("const bank=", 1)[1])
@@ -32,3 +34,7 @@ for section in ("A", "B", "C"):
     counts = Counter(r["d"] for r in rows if r["mode"] == section)
     assert counts == {"eth": 9, "bnd": 9, "cmp": 12}, section
 print("Совпали все 300 вопросов, ключи и пояснения.")
+
+assert (root / "docs/index.html").read_text(encoding="utf-8") == render(), (
+    "Обнови GitHub Pages командой python3 tools/pages.py"
+)
