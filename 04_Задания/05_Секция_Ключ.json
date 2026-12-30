@@ -1,0 +1,242 @@
+{
+  "A1": {
+    "domain": "cmp",
+    "correct": "А",
+    "why": "Клиент оборвал мысль об уходе. А приглашает его закончить мысль или сохранить новую тему. Б подменяет недосказанность выбором между двумя решениями, хотя клиент мог вообще не сомневаться в уходе. В Г коуч уже предполагает, что клиенту что-то мешает.",
+    "source": "Компетенции 2019, п. 6.3",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Г"
+  },
+  "A2": {
+    "domain": "eth",
+    "correct": "Г",
+    "why": "Сначала можно обозначить риск конфликта без имён. Закрытая беседа с председателем сама по себе не даёт разрешения назвать клиента.",
+    "source": "Кодекс 2020, 10, 18",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/11/ICF-Code-of-Ethics-2020.pdf",
+    "comparison": "Б"
+  },
+  "A3": {
+    "domain": "bnd",
+    "correct": "В",
+    "why": "Главный признак — воспоминания месяцами прерывают работу над целью. В Г прогресс возобновился после смены приоритетов. По одному проявлению сильных эмоций вывод делать рано.",
+    "source": "Руководство ICF, с. 9, 10",
+    "url": "https://coachingfederation.org/wp-content/uploads/2024/12/icf-research-guide-referring-client-to-therapy.pdf",
+    "comparison": "Г"
+  },
+  "A4": {
+    "domain": "cmp",
+    "correct": "Б",
+    "why": "У образа моста может быть любой смысл. Вариант В заранее приписывает ему значение перемен.",
+    "source": "Компетенции 2019, №7",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "В"
+  },
+  "A5": {
+    "domain": "bnd",
+    "correct": "Г",
+    "why": "Сам клиент может оценить пользу карьерных встреч и актуальность целей. Для этого ему не нужно передавать оценку терапевта или раскрывать содержание лечения.",
+    "source": "Руководство ICF, с. 19, 21",
+    "url": "https://coachingfederation.org/wp-content/uploads/2024/12/icf-research-guide-referring-client-to-therapy.pdf",
+    "comparison": "Б"
+  },
+  "A6": {
+    "domain": "bnd",
+    "correct": "Б",
+    "why": "Определение ICF говорит о раскрытии личного и профессионального потенциала. Выработка плана в Г — лишь один из возможных результатов.",
+    "source": "Кодекс 2020, определения",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/11/ICF-Code-of-Ethics-2020.pdf",
+    "comparison": "Г"
+  },
+  "A7": {
+    "domain": "bnd",
+    "correct": "Г",
+    "why": "Коуч исследует собственное желание спасать. Измерение самостоятельности клиента могло бы дать полезные сведения о клиенте, но вопрос касается реакции коуча.",
+    "source": "Руководство ICF, с. 9",
+    "url": "https://coachingfederation.org/wp-content/uploads/2024/12/icf-research-guide-referring-client-to-therapy.pdf",
+    "comparison": "В"
+  },
+  "A8": {
+    "domain": "bnd",
+    "correct": "А",
+    "why": "Вопрос о повседневной жизни проясняет влияние изменений. Г проверяет готовность обратиться за помощью, это другой этап разговора.",
+    "source": "Руководство ICF, с. 17",
+    "url": "https://coachingfederation.org/wp-content/uploads/2024/12/icf-research-guide-referring-client-to-therapy.pdf",
+    "comparison": "Г"
+  },
+  "A9": {
+    "domain": "eth",
+    "correct": "В",
+    "why": "Срок уведомления соблюдён. Завершающую встречу можно предложить, обязательной её договор не делает.",
+    "source": "Кодекс 2020, 9",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/11/ICF-Code-of-Ethics-2020.pdf",
+    "comparison": "А"
+  },
+  "A10": {
+    "domain": "cmp",
+    "correct": "В",
+    "why": "Клиент уже назвал три действия. Нужно обобщить, чему он научился. В спрашивает об открытии, Г повторяет запрос на план действий. Г подошёл бы, если бы вопрос касался следующего шага.",
+    "source": "Компетенции 2019, п. 8.6",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Г"
+  },
+  "A11": {
+    "domain": "eth",
+    "correct": "В",
+    "why": "Стороны разрешили сообщать только завершённые этапы. Даже числовая оценка вовлечённости выходит за согласованные рамки.",
+    "source": "Кодекс 2020, 3, 4",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/11/ICF-Code-of-Ethics-2020.pdf",
+    "comparison": "Б"
+  },
+  "A12": {
+    "domain": "eth",
+    "correct": "Г",
+    "why": "Три направления развития по стандарту 16 — личное, профессиональное и этическое. Вариант В заменяет личное развитие оценкой результатов клиентов.",
+    "source": "Кодекс 2020, 16",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/11/ICF-Code-of-Ethics-2020.pdf",
+    "comparison": "В"
+  },
+  "A13": {
+    "domain": "bnd",
+    "correct": "А",
+    "why": "После паузы клиент выразил готовность к репетиции. Уместно сверить состояние и поддержать его выбор. Слёзы сами по себе не требуют прерывать работу.",
+    "source": "Руководство ICF, с. 6, 10",
+    "url": "https://coachingfederation.org/wp-content/uploads/2024/12/icf-research-guide-referring-client-to-therapy.pdf",
+    "comparison": "В"
+  },
+  "A14": {
+    "domain": "bnd",
+    "correct": "А",
+    "why": "Директор просил разобрать решения из карьеры самого руководителя. Передача такого опыта — наставничество. В подошёл бы при запросе на экспертное решение текущей задачи директора. Сравни с №15.",
+    "source": "Компетенции 2019, п. 1.6",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "В"
+  },
+  "A15": {
+    "domain": "bnd",
+    "correct": "А",
+    "why": "Решающий признак — заказчик ждёт от специалиста собственной обоснованной рекомендации о цене. Право команды принять окончательное решение не меняет характер услуги.",
+    "source": "Компетенции 2019, п. 1.6",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Б"
+  },
+  "A16": {
+    "domain": "cmp",
+    "correct": "А",
+    "why": "Вопрос касается взаимной совместимости до договора. А даёт обеим сторонам возможность сверить ожидания на примере. Г переносит оценку на конец оплаченного цикла и оставляет её только клиенту.",
+    "source": "Компетенции 2019, п. 3.5",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Г"
+  },
+  "A17": {
+    "domain": "cmp",
+    "correct": "Б",
+    "why": "Интерес к содержанию работы раскрывают сами задачи. Карьерные возможности в Г могут быть ценными последствиями назначения.",
+    "source": "Компетенции 2019, п. 7.3",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Г"
+  },
+  "A18": {
+    "domain": "bnd",
+    "correct": "Б",
+    "why": "Фонд организовал и определил объём услуг. Этого достаточно для роли спонсора, даже когда коуч работает бесплатно. Ранее эта формулировка вызывала трудности.",
+    "source": "Кодекс 2020, определения",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/11/ICF-Code-of-Ethics-2020.pdf",
+    "comparison": "В"
+  },
+  "A19": {
+    "domain": "cmp",
+    "correct": "А",
+    "why": "Клиент предложил сам нарисовать связи. А сохраняет за ним выбор способа и участия коуча, Б задаёт готовую матрицу.",
+    "source": "Компетенции 2019, п. 4.2",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Б"
+  },
+  "A20": {
+    "domain": "cmp",
+    "correct": "А",
+    "why": "Клиент прямо просит время на обдумывание. Даже бережное отражение фразы в Г сейчас прервало бы его мысль.",
+    "source": "Компетенции 2019, п. 5.6",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Г"
+  },
+  "A21": {
+    "domain": "eth",
+    "correct": "Б",
+    "why": "Нужно обеспечить согласованный порядок удаления или заранее договориться об изменении условий. В Г резервные копии остаются дольше без согласования.",
+    "source": "Кодекс 2020, 7",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/11/ICF-Code-of-Ethics-2020.pdf",
+    "comparison": "Г"
+  },
+  "A22": {
+    "domain": "eth",
+    "correct": "А",
+    "why": "Клиенту важна и потенциальная выгода коуча. Ожидание фактического получения скидки лишает клиента этой информации при выборе.",
+    "source": "Кодекс 2020, 12",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/11/ICF-Code-of-Ethics-2020.pdf",
+    "comparison": "Б"
+  },
+  "A23": {
+    "domain": "cmp",
+    "correct": "Г",
+    "why": "Порядок задан самим клиентом. Сначала наблюдаемый факт, затем мнение сотрудника, затем оценка руководителя. В Б оценка звучит раньше мнения. Для проверки этого эксперимента порядок принципиален.",
+    "source": "Компетенции 2019, п. 8.2",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Б"
+  },
+  "A24": {
+    "domain": "eth",
+    "correct": "А",
+    "why": "Доступный формат сохраняет учебную цель. Дополнительное время в В бесполезно, если исходный материал остаётся недоступным.",
+    "source": "Кодекс 2020, 25",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/11/ICF-Code-of-Ethics-2020.pdf",
+    "comparison": "В"
+  },
+  "A25": {
+    "domain": "cmp",
+    "correct": "Б",
+    "why": "Значимость результата — что изменится для клиента, если он примет решение сегодня. Критерий успеха — как он узнает, что решение принято. В проверяет критерий, который клиент уже назвал. Ему нужен ответ «да» или «нет».",
+    "source": "Минимальные требования ACC, раздел 3",
+    "url": "https://coachingfederation.org/credentialing/performance-evaluations/criteria-for-assessing-acc/",
+    "comparison": "В"
+  },
+  "A26": {
+    "domain": "eth",
+    "correct": "Б",
+    "why": "При расхождении ожиданий проясняют роли и обязанности до начала работы над запросом. Пробная работа с неясными ролями откладывает согласование.",
+    "source": "Кодекс 2020, 1, 2",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/11/ICF-Code-of-Ethics-2020.pdf",
+    "comparison": "Г"
+  },
+  "A27": {
+    "domain": "cmp",
+    "correct": "Б",
+    "why": "Перенос подразумевает другую ситуацию. В Г клиент повторяет действие в разговоре с тем же руководителем на ту же тему.",
+    "source": "Компетенции 2019, п. 8.1",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Г"
+  },
+  "A28": {
+    "domain": "eth",
+    "correct": "Б",
+    "why": "При отсутствии срочной угрозы первый шаг — уважительно прояснить ситуацию с коллегой. Формальное обращение предусмотрено, если вопрос не решён.",
+    "source": "Кодекс 2020, 14",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/11/ICF-Code-of-Ethics-2020.pdf",
+    "comparison": "В"
+  },
+  "A29": {
+    "domain": "cmp",
+    "correct": "В",
+    "why": "Клиент просит проверить, есть ли другие возможности. Сравнение двух имеющихся вариантов сохраняет исходное ограничение.",
+    "source": "Компетенции 2019, п. 7.4",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Г"
+  },
+  "A30": {
+    "domain": "cmp",
+    "correct": "А",
+    "why": "Коуч исследует влияние собственных культурных установок на практику. Речь о его рефлексии, а не о пробуждении осознанности у клиента.",
+    "source": "Компетенции 2019, п. 2.4",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "В"
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "C1": {
+    "domain": "eth",
+    "correct": "Б",
+    "why": "Стороны должны понимать конкретные финансовые договорённости данного контракта.",
+    "source": "Кодекс 2020, 1",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/11/ICF-Code-of-Ethics-2020.pdf"
+  },
+  "C2": {
+    "domain": "eth",
+    "correct": "А",
+    "why": "Удаление важно, но не решает вопрос допустимости передачи и доступа к данным.",
+    "source": "Кодекс 2020, 3, 7",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/11/ICF-Code-of-Ethics-2020.pdf"
+  },
+  "C3": {
+    "domain": "eth",
+    "correct": "В",
+    "why": "Само подозрение не разрешает сообщать содержание разговора работодателю. Учитывают закон и договорённости.",
+    "source": "Кодекс 2020, 5",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/11/ICF-Code-of-Ethics-2020.pdf"
+  },
+  "C4": {
+    "domain": "eth",
+    "correct": "Г",
+    "why": "Клиент вправе выйти по условиям договора. Одновременные отношения нужно оценить, автоматической связи между исходами нет.",
+    "source": "Кодекс 2020, 9, 10",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/11/ICF-Code-of-Ethics-2020.pdf"
+  },
+  "C5": {
+    "domain": "eth",
+    "correct": "А",
+    "why": "Связь между рекомендацией и получаемой привилегией определяет применение стандарта 12.",
+    "source": "Кодекс 2020, 12",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/11/ICF-Code-of-Ethics-2020.pdf"
+  },
+  "C6": {
+    "domain": "eth",
+    "correct": "В",
+    "why": "В отличие от первого обнаружения нарушения, этап уважительного обсуждения уже пройден.",
+    "source": "Кодекс 2020, 14",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/11/ICF-Code-of-Ethics-2020.pdf"
+  },
+  "C7": {
+    "domain": "eth",
+    "correct": "Б",
+    "why": "Стандарт 22 касается повышения осведомлённости об этических обязательствах.",
+    "source": "Кодекс 2020, 22",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/11/ICF-Code-of-Ethics-2020.pdf"
+  },
+  "C8": {
+    "domain": "eth",
+    "correct": "Г",
+    "why": "Границы определяют с учётом человека и культуры. Групповой обычай не заменяет личного согласования.",
+    "source": "Кодекс 2020, 23",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/11/ICF-Code-of-Ethics-2020.pdf"
+  },
+  "C9": {
+    "domain": "eth",
+    "correct": "Б",
+    "why": "Оценка способности к изменениям только по возрасту основана на стереотипе. Остальные решения направлены на доступность.",
+    "source": "Кодекс 2020, 25",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/11/ICF-Code-of-Ethics-2020.pdf"
+  },
+  "C10": {
+    "domain": "bnd",
+    "correct": "А",
+    "why": "Ключевые признаки — партнёрство и творческое исследование, направленные на раскрытие потенциала.",
+    "source": "Кодекс 2020, определения",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/11/ICF-Code-of-Ethics-2020.pdf"
+  },
+  "C11": {
+    "domain": "bnd",
+    "correct": "А",
+    "why": "Остальные действия встречаются в обоих форматах. Отличительная опора наставника — собственный профильный опыт.",
+    "source": "Компетенции 2019, п. 1.6",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf"
+  },
+  "C12": {
+    "domain": "bnd",
+    "correct": "Б",
+    "why": "Подготовка экспертного заключения выходит за рамки коучинга. Сначала определяют, какая именно услуга нужна.",
+    "source": "Компетенции 2019, п. 1.6",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf"
+  },
+  "C13": {
+    "domain": "bnd",
+    "correct": "А",
+    "why": "Ответственность за выбор остаётся у клиента. Коуч отвечает за качество процесса в согласованных границах.",
+    "source": "Компетенции 2019, п. 3.1",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf"
+  },
+  "C14": {
+    "domain": "bnd",
+    "correct": "Б",
+    "why": "Определяющей является цель вмешательства. Прошлое, семья и чувства сами по себе допустимы в коучинге.",
+    "source": "Руководство ICF, с. 6, 10",
+    "url": "https://coachingfederation.org/wp-content/uploads/2024/12/icf-research-guide-referring-client-to-therapy.pdf"
+  },
+  "C15": {
+    "domain": "bnd",
+    "correct": "В",
+    "why": "Важны сочетание, длительность и влияние на жизнь. Коуч не устанавливает диагноз.",
+    "source": "Руководство ICF, с. 12",
+    "url": "https://coachingfederation.org/wp-content/uploads/2024/12/icf-research-guide-referring-client-to-therapy.pdf"
+  },
+  "C16": {
+    "domain": "bnd",
+    "correct": "В",
+    "why": "Пауза и открытый вопрос оставляют место для собственной реакции клиента.",
+    "source": "Руководство ICF, с. 17",
+    "url": "https://coachingfederation.org/wp-content/uploads/2024/12/icf-research-guide-referring-client-to-therapy.pdf"
+  },
+  "C17": {
+    "domain": "bnd",
+    "correct": "Г",
+    "why": "Полезная работа в границах договора может продолжаться. Если польза исчезнет, стоит пересмотреть соглашение.",
+    "source": "Руководство ICF, с. 18, 19",
+    "url": "https://coachingfederation.org/wp-content/uploads/2024/12/icf-research-guide-referring-client-to-therapy.pdf"
+  },
+  "C18": {
+    "domain": "bnd",
+    "correct": "В",
+    "why": "Ресурсом может быть другой коуч, наставник или профильный специалист. Важен характер запроса.",
+    "source": "Руководство ICF, с. 9, 10",
+    "url": "https://coachingfederation.org/wp-content/uploads/2024/12/icf-research-guide-referring-client-to-therapy.pdf"
+  },
+  "C19": {
+    "domain": "cmp",
+    "correct": "В",
+    "why": "Коуч может помогать исследовать последствия, сохраняя право клиента решать.",
+    "source": "Компетенции 2019, п. 2.1",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf"
+  },
+  "C20": {
+    "domain": "cmp",
+    "correct": "В",
+    "why": "Организация встреч и условия прекращения входят в общее соглашение.",
+    "source": "Компетенции 2019, п. 3.3",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf"
+  },
+  "C21": {
+    "domain": "cmp",
+    "correct": "Б",
+    "why": "Завершение отношений регулирует пункт 3.11. Пункт 8.8 описывает финал отдельной сессии.",
+    "source": "Компетенции 2019, п. 3.11",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf"
+  },
+  "C22": {
+    "domain": "cmp",
+    "correct": "Б",
+    "why": "Открытый вопрос о контексте не приписывает семье контроль или сопротивление.",
+    "source": "Компетенции 2019, п. 4.1",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf"
+  },
+  "C23": {
+    "domain": "cmp",
+    "correct": "А",
+    "why": "Комфорт в неизвестности позволяет следовать исследованию клиента без преждевременного вывода.",
+    "source": "Компетенции 2019, п. 5.5",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf"
+  },
+  "C24": {
+    "domain": "cmp",
+    "correct": "А",
+    "why": "Поиск повторяющихся тем между встречами — 6.6. Исследование факторов закономерности с клиентом относится к 7.8.",
+    "source": "Компетенции 2019, п. 6.6",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf"
+  },
+  "C25": {
+    "domain": "cmp",
+    "correct": "Б",
+    "why": "Сопоставление двух высказываний оставляет смысл открытым, без ярлыка и предписания.",
+    "source": "Компетенции 2019, п. 7.2",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf"
+  },
+  "C26": {
+    "domain": "cmp",
+    "correct": "А",
+    "why": "В открытом образе будущего содержание создаёт клиент. Кабинет и должность уже задают чужую картину.",
+    "source": "Компетенции 2019, п. 7.4",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf"
+  },
+  "C27": {
+    "domain": "cmp",
+    "correct": "Г",
+    "why": "Прежде чем усиливать контроль, проверь принадлежность и актуальность цели.",
+    "source": "Компетенции 2019, п. 8.3",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf"
+  },
+  "C28": {
+    "domain": "cmp",
+    "correct": "Г",
+    "why": "Срок отвечает на вопрос «когда». Критерий показывает, что именно клиент сочтёт результатом.",
+    "source": "Компетенции 2019, п. 3.8",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf"
+  },
+  "C29": {
+    "domain": "cmp",
+    "correct": "Г",
+    "why": "Речь о состоявшемся результате. Признание уникального качества было бы проявлением 4.3.",
+    "source": "Компетенции 2019, п. 8.7",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf"
+  },
+  "C30": {
+    "domain": "cmp",
+    "correct": "Г",
+    "why": "Клиент генерирует идеи и определяет готовность. Оценка чужого меню ограничивает пространство выбора.",
+    "source": "Компетенции 2019, п. 7.9",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf"
+  }
+}

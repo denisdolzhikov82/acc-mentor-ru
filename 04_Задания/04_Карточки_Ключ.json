@@ -1,0 +1,506 @@
+{
+  "V1": {
+    "domain": "cmp",
+    "correct": "А",
+    "why": "Сейчас стороны устанавливают условия работы. Соблюдение уже согласованной тайны относится к 1.5.",
+    "source": "Компетенции 2019, п. 3.3",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Г"
+  },
+  "V2": {
+    "domain": "cmp",
+    "correct": "Г",
+    "why": "Клиент ищет механизм повторения. Когда коуч только замечает повтор, это 6.6.",
+    "source": "Компетенции 2019, п. 7.8",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "А"
+  },
+  "V3": {
+    "domain": "cmp",
+    "correct": "А",
+    "why": "Связь выявил коуч, проследив несколько встреч. Исследование причин вместе с клиентом было бы следующим шагом.",
+    "source": "Компетенции 2019, п. 6.6",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Б"
+  },
+  "V4": {
+    "domain": "cmp",
+    "correct": "А",
+    "why": "Коуч вызывает осознание личного убеждения. Уважение к убеждениям само по себе относится к доверию.",
+    "source": "Компетенции 2019, п. 7.3",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Г"
+  },
+  "V5": {
+    "domain": "cmp",
+    "correct": "В",
+    "why": "Предмет внимания — изменение в эмоциональном состоянии. Уверенность коуча при сильных эмоциях относится к 5.4.",
+    "source": "Компетенции 2019, п. 6.4",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Г"
+  },
+  "V6": {
+    "domain": "cmp",
+    "correct": "А",
+    "why": "В центре то, благодаря чему получается двигаться. Сам достигнутый рубеж отмечают в 8.7.",
+    "source": "Компетенции 2019, п. 7.6",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Б"
+  },
+  "V7": {
+    "domain": "cmp",
+    "correct": "В",
+    "why": "Коуч проверяет недосказанность. Цель встречи в этом эпизоде не меняют.",
+    "source": "Компетенции 2019, п. 6.3",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "А"
+  },
+  "V8": {
+    "domain": "cmp",
+    "correct": "А",
+    "why": "Партнёры определяют меру успеха встречи. Вопрос о применении уже найденного решения относился бы к развитию.",
+    "source": "Компетенции 2019, п. 3.8",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "В"
+  },
+  "V9": {
+    "domain": "cmp",
+    "correct": "Г",
+    "why": "Получатель внешней помощи — клиент. Когда поддержку ищет сам коуч для своей работы, смотри 2.8.",
+    "source": "Компетенции 2019, п. 1.7",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Б"
+  },
+  "V10": {
+    "domain": "cmp",
+    "correct": "А",
+    "why": "Речь о плане всего сотрудничества. Действия для закрепления конкретного открытия относятся к 8.2.",
+    "source": "Компетенции 2019, п. 3.4",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "В"
+  },
+  "V11": {
+    "domain": "cmp",
+    "correct": "Б",
+    "why": "Применяется действующее условие о тайне. Порядок передачи согласовывали раньше, в рамках 3.3.",
+    "source": "Компетенции 2019, п. 1.5",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Г"
+  },
+  "V12": {
+    "domain": "cmp",
+    "correct": "А",
+    "why": "Задача — создать общее понимание процесса до работы. Пункт 1.6 про сохранение границ ролей в практике.",
+    "source": "Компетенции 2019, п. 3.1",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Б"
+  },
+  "V13": {
+    "domain": "cmp",
+    "correct": "Г",
+    "why": "Разграничение помогающих ролей относится к этической практике. Переговоры об условиях двух услуг были бы отдельным действием.",
+    "source": "Компетенции 2019, п. 1.6",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "В"
+  },
+  "V14": {
+    "domain": "cmp",
+    "correct": "Г",
+    "why": "Клиент подводит итог обучения. Когда коуч сверяет содержание рассказа, это 6.2.",
+    "source": "Компетенции 2019, п. 8.6",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "А"
+  },
+  "V15": {
+    "domain": "cmp",
+    "correct": "А",
+    "why": "Коуч приглашает взглянуть на противоречие ради открытия. Пересказом услышанного он бы только проверил понимание.",
+    "source": "Компетенции 2019, п. 7.2",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Г"
+  },
+  "V16": {
+    "domain": "cmp",
+    "correct": "А",
+    "why": "Коуч исправляет искажение факта перед спонсором. Личная открытость как способ выстроить доверие имеет другую задачу.",
+    "source": "Компетенции 2019, п. 1.1",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Г"
+  },
+  "V17": {
+    "domain": "cmp",
+    "correct": "Г",
+    "why": "Выбирают предмет работы для достижения результата. Критерий успеха отвечал бы на вопрос «Как узнаем, что получилось?».",
+    "source": "Компетенции 2019, п. 3.7",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "В"
+  },
+  "V18": {
+    "domain": "cmp",
+    "correct": "А",
+    "why": "Здесь важно понять человека в его среде. В 6.1 контекст помогает расшифровать конкретное высказывание.",
+    "source": "Компетенции 2019, п. 4.1",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Б"
+  },
+  "V19": {
+    "domain": "cmp",
+    "correct": "А",
+    "why": "Оценивается способность коуча быть рядом с сильной эмоцией. Слова поддержки относились бы к 4.4.",
+    "source": "Компетенции 2019, п. 5.4",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Г"
+  },
+  "V20": {
+    "domain": "cmp",
+    "correct": "В",
+    "why": "Коуч даёт почувствовать поддержку через конкретную реплику. Его внутренняя устойчивость в условии не оценивается.",
+    "source": "Компетенции 2019, п. 4.4",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Б"
+  },
+  "V21": {
+    "domain": "cmp",
+    "correct": "А",
+    "why": "Это согласование ожиданий и ответственности. Конкретные условия оплаты и расписание уточняются в соседнем пункте 3.3.",
+    "source": "Компетенции 2019, п. 3.2",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Г"
+  },
+  "V22": {
+    "domain": "cmp",
+    "correct": "Г",
+    "why": "Завершается одна встреча. Завершение всего сотрудничества описано в 3.11.",
+    "source": "Компетенции 2019, п. 8.8",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "А"
+  },
+  "V23": {
+    "domain": "cmp",
+    "correct": "Г",
+    "why": "Пока речь о том, как коуч использует своё внутреннее чутьё. В 7.11 он уже делится догадкой с клиентом.",
+    "source": "Компетенции 2019, п. 2.5",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "А"
+  },
+  "V24": {
+    "domain": "cmp",
+    "correct": "Г",
+    "why": "Клиенту предлагают переосмыслить событие. Перенос нового взгляда в поведение относится к следующему этапу.",
+    "source": "Компетенции 2019, п. 7.10",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "В"
+  },
+  "V25": {
+    "domain": "cmp",
+    "correct": "А",
+    "why": "Предмет внимания — влияние культуры на суждения самого коуча. Понимание мира клиента относится к 4.1.",
+    "source": "Компетенции 2019, п. 2.4",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "В"
+  },
+  "V26": {
+    "domain": "cmp",
+    "correct": "Г",
+    "why": "Он соединяет несколько каналов сообщения. Своей интерпретации он пока не предлагает.",
+    "source": "Компетенции 2019, п. 6.5",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "А"
+  },
+  "V27": {
+    "domain": "cmp",
+    "correct": "Г",
+    "why": "Норма распространяется на всех участников. Уважение индивидуального стиля клиента отдельно раскрыто в 4.2.",
+    "source": "Компетенции 2019, п. 1.3",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "А"
+  },
+  "V28": {
+    "domain": "cmp",
+    "correct": "Б",
+    "why": "Задача — расширить рамки мышления. Договариваться о конкретном действии пока рано.",
+    "source": "Компетенции 2019, п. 7.4",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "В"
+  },
+  "V29": {
+    "domain": "cmp",
+    "correct": "Г",
+    "why": "Коуч делает безопасным выражение позиции. Исследование замеченного изменения эмоций имело бы другой фокус.",
+    "source": "Компетенции 2019, п. 4.5",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "В"
+  },
+  "V30": {
+    "domain": "cmp",
+    "correct": "В",
+    "why": "Самостоятельность проявляется в конкретном решении об ответственности. В 2.1 описано общее убеждение коуча.",
+    "source": "Компетенции 2019, п. 8.3",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Б"
+  },
+  "V31": {
+    "domain": "cmp",
+    "correct": "Г",
+    "why": "Речь о качестве присутствия во время беседы. Конкретной техники вопроса в условии нет.",
+    "source": "Компетенции 2019, п. 5.2",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "В"
+  },
+  "V32": {
+    "domain": "cmp",
+    "correct": "В",
+    "why": "В фокусе проживание текущего момента. В 6.4 коуч замечает и исследует конкретный сигнал.",
+    "source": "Компетенции 2019, п. 7.5",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "А"
+  },
+  "V33": {
+    "domain": "cmp",
+    "correct": "А",
+    "why": "Партнёры уточняют желаемый результат сессии. Способ его измерения пока не обсуждают.",
+    "source": "Компетенции 2019, п. 3.6",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Б"
+  },
+  "V34": {
+    "domain": "cmp",
+    "correct": "Г",
+    "why": "Внимание остаётся в контакте здесь и сейчас. Операций с содержанием сообщения в примере нет.",
+    "source": "Компетенции 2019, п. 5.1",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "В"
+  },
+  "V35": {
+    "domain": "cmp",
+    "correct": "В",
+    "why": "Это развитие самого коуча. Размышление над прошедшей встречей имеет отдельный пункт 2.3.",
+    "source": "Компетенции 2019, п. 2.2",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Б"
+  },
+  "V36": {
+    "domain": "cmp",
+    "correct": "Г",
+    "why": "Цель пересказа — сверить понимание. Итоги того, чему клиент научился, подводят в 8.6.",
+    "source": "Компетенции 2019, п. 6.2",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "А"
+  },
+  "V37": {
+    "domain": "cmp",
+    "correct": "А",
+    "why": "Вопрос об убеждении коуча. Пункт 8.3 показывает, как автономия реализуется при планировании.",
+    "source": "Компетенции 2019, п. 2.1",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Г"
+  },
+  "V38": {
+    "domain": "cmp",
+    "correct": "Б",
+    "why": "Это взаимная проверка совместимости до начала программы. Критерии достижения цели появились бы при планировании.",
+    "source": "Компетенции 2019, п. 3.5",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "В"
+  },
+  "V39": {
+    "domain": "cmp",
+    "correct": "Б",
+    "why": "Вопрос о препятствии и поддержке для конкретного шага. Поиск новых идей сам по себе относится к 7.9.",
+    "source": "Компетенции 2019, п. 8.5",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "А"
+  },
+  "V40": {
+    "domain": "cmp",
+    "correct": "В",
+    "why": "Опыт влияет на выбор способа вызвать открытие. В 4.1 коуч ещё узнаёт мир клиента.",
+    "source": "Компетенции 2019, п. 7.1",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Б"
+  },
+  "V41": {
+    "domain": "cmp",
+    "correct": "В",
+    "why": "Решающий признак — следование этическим нормам как ориентиру поведения.",
+    "source": "Компетенции 2019, п. 1.4",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "А"
+  },
+  "V42": {
+    "domain": "cmp",
+    "correct": "Г",
+    "why": "Тишина может помогать открытию, но отдельный пункт о пространстве для паузы находится в 5.6.",
+    "source": "Компетенции 2019, п. 5.6",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "В"
+  },
+  "V43": {
+    "domain": "cmp",
+    "correct": "Г",
+    "why": "Меняется способ помочь клиенту увидеть новое с учётом возникшей потребности. Уважение к индивидуальному стилю общения — акцент 4.2.",
+    "source": "Компетенции 2019, п. 7.7",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "А"
+  },
+  "V44": {
+    "domain": "cmp",
+    "correct": "Б",
+    "why": "Рефлексия направлена на собственную практику между встречами. Это отличается от паузы клиента внутри сессии.",
+    "source": "Компетенции 2019, п. 2.3",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "А"
+  },
+  "V45": {
+    "domain": "cmp",
+    "correct": "Г",
+    "why": "Предмет решения — отношения целиком. Для закрытия отдельной встречи смотри 8.8.",
+    "source": "Компетенции 2019, п. 3.11",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "В"
+  },
+  "V46": {
+    "domain": "cmp",
+    "correct": "В",
+    "why": "Реплика сопоставляет поведение с целью и отмечает достигнутое. Проявленный талант отдельно признают в 4.3.",
+    "source": "Компетенции 2019, п. 8.7",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Г"
+  },
+  "V47": {
+    "domain": "cmp",
+    "correct": "А",
+    "why": "Опора на согласованный результат сохраняется до изменения намерения клиента. Фокус здесь задаёт договорённость.",
+    "source": "Компетенции 2019, п. 3.10",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Г"
+  },
+  "V48": {
+    "domain": "cmp",
+    "correct": "В",
+    "why": "Ключ — открытость ради доверия в отношениях. Общая норма честности охватывает более широкий круг ситуаций.",
+    "source": "Компетенции 2019, п. 4.6",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "А"
+  },
+  "V49": {
+    "domain": "cmp",
+    "correct": "Б",
+    "why": "Развивается способность в долгосрочной перспективе. Применение навыка в конкретный момент соответствует 5.3.",
+    "source": "Компетенции 2019, п. 2.6",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Г"
+  },
+  "V50": {
+    "domain": "cmp",
+    "correct": "В",
+    "why": "Открытие уже состоялось. Сейчас его переносят в жизнь.",
+    "source": "Компетенции 2019, п. 8.1",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Б"
+  },
+  "V51": {
+    "domain": "cmp",
+    "correct": "В",
+    "why": "Коучу комфортно с отсутствием готового ответа в момент встречи.",
+    "source": "Компетенции 2019, п. 5.5",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "А"
+  },
+  "V52": {
+    "domain": "cmp",
+    "correct": "Б",
+    "why": "Подготовка происходит до разговора. Во время встречи саморегуляция поддерживала бы присутствие.",
+    "source": "Компетенции 2019, п. 2.7",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "А"
+  },
+  "V53": {
+    "domain": "cmp",
+    "correct": "Б",
+    "why": "Обсуждают возможные уроки действия. Подготовка к препятствиям относится к 8.5.",
+    "source": "Компетенции 2019, п. 8.4",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "В"
+  },
+  "V54": {
+    "domain": "cmp",
+    "correct": "Г",
+    "why": "Идёт рождение идей у клиента. Детальный план и поддержка понадобятся при следующем шаге.",
+    "source": "Компетенции 2019, п. 7.9",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Б"
+  },
+  "V55": {
+    "domain": "cmp",
+    "correct": "Г",
+    "why": "Это нормативное требование. В 4.1 цель — узнать личный контекст клиента для укрепления отношений.",
+    "source": "Компетенции 2019, п. 1.2",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "В"
+  },
+  "V56": {
+    "domain": "cmp",
+    "correct": "А",
+    "why": "Действие закрепляет полученное знание. Согласование всей программы относится к 3.4.",
+    "source": "Компетенции 2019, п. 8.2",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "В"
+  },
+  "V57": {
+    "domain": "cmp",
+    "correct": "А",
+    "why": "Партнёры вместе управляют оставшимся временем и фокусом.",
+    "source": "Компетенции 2019, п. 3.9",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Б"
+  },
+  "V58": {
+    "domain": "cmp",
+    "correct": "Б",
+    "why": "Контекст используется, чтобы точнее понять конкретное сообщение. В 4.1 задача шире — понять самого человека.",
+    "source": "Компетенции 2019, п. 6.1",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Г"
+  },
+  "V59": {
+    "domain": "cmp",
+    "correct": "Б",
+    "why": "Коуч предлагает собственную ассоциацию и легко допускает отказ от неё. Простое отражение услышанного сохранило бы образ клиента.",
+    "source": "Компетенции 2019, п. 7.11",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "А"
+  },
+  "V60": {
+    "domain": "cmp",
+    "correct": "Б",
+    "why": "Акцент на уважении к идентичности и языку. Технику исследования для получения инсайта здесь не меняют.",
+    "source": "Компетенции 2019, п. 4.2",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "В"
+  },
+  "V61": {
+    "domain": "cmp",
+    "correct": "В",
+    "why": "Саморегуляция применяется прямо в беседе. Развитие этого умения заранее относится к 2.6.",
+    "source": "Компетенции 2019, п. 5.3",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "Б"
+  },
+  "V62": {
+    "domain": "cmp",
+    "correct": "Б",
+    "why": "Поддержку ищет сам коуч. Направление клиента к другому специалисту относится к 1.7.",
+    "source": "Компетенции 2019, п. 2.8",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "В"
+  },
+  "V63": {
+    "domain": "cmp",
+    "correct": "Г",
+    "why": "В центре реплики — авторская находка клиентки. В 8.7 коуч отметил бы изменение относительно цели.",
+    "source": "Компетенции 2019, п. 4.3",
+    "url": "https://coachingfederation.org/wp-content/uploads/2025/02/russian-icf-cs-core-competencies-2019.pdf",
+    "comparison": "В"
+  }
+}
